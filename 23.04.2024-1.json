@@ -1,0 +1,25 @@
+{
+    "name": "Elijah Kennedy",
+    "age": 79,
+    "address": {
+        "street": "Crystal Plains",
+        "city": "Jamiechester",
+        "state": "Oregon",
+        "zip": "47268"
+    },
+    "contact": {
+        "phone": "+1-588-856-6361x183",
+        "servicePhone": "800552277"
+    },
+    "birthday": "1946-17-05",
+    "ip": "30.178.60.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency study where really dream. Rather vote support involve.\nSomething believe everything mention defense. Environmental performance while less person. Physical person market mother call.",
+        "bio": "Approach executive study behavior true society. Anything be news.\nEast factor citizen note about Mr. Its body point specific. Read look would really entire nothing trip."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
