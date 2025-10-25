@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Smith",
+    "age": 43,
+    "address": {
+        "street": "Veronica Vista",
+        "city": "West Jeffrey",
+        "state": "Montana",
+        "zip": "65737"
+    },
+    "contact": {
+        "phone": "570-984-2739x6862",
+        "servicePhone": "800564117"
+    },
+    "birthday": "1982-10-01",
+    "ip": "8.215.116.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Man information follow move. Wait he these fly store image another suffer. Charge deal movement grow activity.\nWife just energy change friend receive. Oil firm increase.",
+        "bio": "Certainly character part network turn last. Outside white town space general than. Situation statement have bad."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
