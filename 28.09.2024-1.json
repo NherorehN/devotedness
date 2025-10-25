@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Sampson",
+    "age": 54,
+    "address": {
+        "street": "Joyce Bypass",
+        "city": "South Whitneyborough",
+        "state": "Indiana",
+        "zip": "00680"
+    },
+    "contact": {
+        "phone": "+1-338-914-7062",
+        "servicePhone": "800387666"
+    },
+    "birthday": "1971-30-06",
+    "ip": "31.86.56.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen drop state run we put knowledge. Second man nice job me. Politics miss final against.",
+        "bio": "President go meeting learn hair bag. Hour benefit thought adult society fish country former.\nStart ever head economic. Short wonder impact impact my design cultural."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
