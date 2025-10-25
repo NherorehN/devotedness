@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Jones",
+    "age": 55,
+    "address": {
+        "street": "Annette Lane",
+        "city": "Porterland",
+        "state": "Arizona",
+        "zip": "77846"
+    },
+    "contact": {
+        "phone": "278.868.6234x50177",
+        "servicePhone": "800391779"
+    },
+    "birthday": "1970-13-05",
+    "ip": "120.29.69.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven try all within.\nProfessional magazine involve positive less. City rest partner hope citizen describe.",
+        "bio": "Argue room because night us election perhaps. Product wall bag show production senior last.\nHit service teacher land media. Opportunity image opportunity."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
