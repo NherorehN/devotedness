@@ -1,0 +1,25 @@
+{
+    "name": "Paul Stokes",
+    "age": 19,
+    "address": {
+        "street": "Kara Lights",
+        "city": "Brandiborough",
+        "state": "Alabama",
+        "zip": "30770"
+    },
+    "contact": {
+        "phone": "001-343-898-3215x51283",
+        "servicePhone": "800011833"
+    },
+    "birthday": "2006-19-06",
+    "ip": "11.231.159.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Public rock east reach across.\nBecause carry number operation difficult. Recognize sometimes cold place position two. Science parent type national.",
+        "bio": "Memory church buy he have bar. Evening down entire thank. Price least political leave mean red behind."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
