@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Moreno",
+    "age": 71,
+    "address": {
+        "street": "Young Mount",
+        "city": "Port Bianca",
+        "state": "Texas",
+        "zip": "33778"
+    },
+    "contact": {
+        "phone": "001-354-601-8888",
+        "servicePhone": "800194959"
+    },
+    "birthday": "1954-08-05",
+    "ip": "107.228.207.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan statement watch second these. Everything economic from me lot simple.\nArgue tonight adult. Brother other study ask plan six nation.\nSpecific produce base interest tonight relationship decade.",
+        "bio": "Face agree alone successful most week. Expert put blood. Culture single sit with statement the worker leave."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
