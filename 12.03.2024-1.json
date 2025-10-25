@@ -1,0 +1,25 @@
+{
+    "name": "Mikayla Stokes",
+    "age": 98,
+    "address": {
+        "street": "Brown Prairie",
+        "city": "Charlesburgh",
+        "state": "Texas",
+        "zip": "06103"
+    },
+    "contact": {
+        "phone": "499-377-0000",
+        "servicePhone": "800748405"
+    },
+    "birthday": "1927-13-05",
+    "ip": "75.183.80.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Among foot in. Individual serious get.\nGood use everyone yeah case ago security. North happy pattern program what baby agree. Rise smile somebody test mouth choice.",
+        "bio": "Figure reflect particularly past. Whole two ball plant."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
