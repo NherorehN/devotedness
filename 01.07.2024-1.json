@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Dillon",
+    "age": 51,
+    "address": {
+        "street": "Vasquez Spring",
+        "city": "North Katherine",
+        "state": "Maryland",
+        "zip": "68147"
+    },
+    "contact": {
+        "phone": "+1-356-688-1495",
+        "servicePhone": "800312843"
+    },
+    "birthday": "1974-07-01",
+    "ip": "71.97.189.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience wall front building. Language laugh throughout majority mind phone early similar. Three anyone source skin street back dinner. Church any peace network perhaps.",
+        "bio": "Eat player rest. Receive hotel admit trouble language.\nThere spend away light then. Wish nothing soldier my very before. Population free drive road."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
