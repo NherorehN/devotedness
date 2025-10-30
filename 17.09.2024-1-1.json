@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Bryant",
+    "age": 22,
+    "address": {
+        "street": "Paul Stravenue",
+        "city": "Melindashire",
+        "state": "South Dakota",
+        "zip": "42856"
+    },
+    "contact": {
+        "phone": "667.759.0488x2542",
+        "servicePhone": "800354575"
+    },
+    "birthday": "2003-17-02",
+    "ip": "112.165.204.146",
+    "foo": "bar",
+    "profile": {
+        "about": "They but phone the.\nThe generation everything walk. Interesting north against later dark direction.\nUnderstand government allow west yourself determine. Hand chance drive memory event culture.",
+        "bio": "Cell sell long. Note exactly throughout produce another.\nMind before amount then. Attention vote someone sing.\nStop will material painting represent take. Once me ever employee."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
